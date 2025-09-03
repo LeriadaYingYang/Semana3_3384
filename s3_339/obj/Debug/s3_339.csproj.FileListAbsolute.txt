@@ -1,0 +1,8 @@
+C:\Users\UCLAB521\source\repos\s3_339\s3_339\bin\Debug\s3_339.exe.config
+C:\Users\UCLAB521\source\repos\s3_339\s3_339\bin\Debug\s3_339.exe
+C:\Users\UCLAB521\source\repos\s3_339\s3_339\bin\Debug\s3_339.pdb
+C:\Users\UCLAB521\source\repos\s3_339\s3_339\obj\Debug\s3_339.csproj.AssemblyReference.cache
+C:\Users\UCLAB521\source\repos\s3_339\s3_339\obj\Debug\s3_339.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB521\source\repos\s3_339\s3_339\obj\Debug\s3_339.exe
+C:\Users\UCLAB521\source\repos\s3_339\s3_339\obj\Debug\s3_339.pdb
+C:\Users\UCLAB521\source\repos\s3_339\s3_339\obj\Debug\s3_339.exe.config
